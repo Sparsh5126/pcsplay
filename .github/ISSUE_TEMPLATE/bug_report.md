@@ -30,7 +30,7 @@ If applicable, add screenshots to help explain your problem.
  - OS: [e.g. SteamOS]
  - Version [e.g. 22]
  - Device [e.g. Steam Deck]
- - pcsplay Version [e.g. 1.10.1]
+ - pcsplay Version [e.g. 1.0.0]
 
 **Additional context**
 Add any other context about the problem here.
