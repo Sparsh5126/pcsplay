@@ -1,0 +1,57 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>settings-20px.svg</file>
+    <file>add-24px.svg</file>
+    <file>status-ok.svg</file>
+    <file>status-bad.svg</file>
+    <file>status-warn.svg</file>
+    <file>play-48.svg</file>
+    <file>plus-48.svg</file>
+    <file>power-24.svg</file>
+    <file>refresh-24.svg</file>
+    <file>help-24.svg</file>
+    <file>tunnel-24.svg</file>
+    <file>guide-pc.svg</file>
+    <file>guide-cloud.svg</file>
+    <file>guide-shield.svg</file>
+    <file>guide-console.svg</file>
+    <file>guide-pulse.svg</file>
+    <file>guide-message.svg</file>
+    <file>guide-gauge.svg</file>
+    <file>guide-bars.svg</file>
+    <file>guide-layers.svg</file>
+    <file>guide-chip.svg</file>
+    <file>guide-replay.svg</file>
+    <file>guide-wifi.svg</file>
+    <file>guide-mouse.svg</file>
+    <file>guide-capture.svg</file>
+    <file>discover-24px.svg</file>
+    <file>discover-off-24px.svg</file>
+    <file>chiaking.svg</file>
+    <file>pcsplay.svg</file>
+    <file>chiaking-logo.svg</file>
+    <file>chiaking-logo-white.svg</file>
+    <file>chiaki.svg</file>
+    <file>chiaki_macos.svg</file>
+    <file>chiaking_macos.svg</file>
+    <file>console-ps4.svg</file>
+    <file>console-ps5.svg</file>
+    <file>buttons-ps.svg</file>
+    <file>buttons-deck.svg</file>
+    <file>l1.svg</file>
+    <file>r1.svg</file>
+    <file>l3.svg</file>
+    <file>r3.svg</file>
+    <file>options.svg</file>
+    <file>steam_hero.png</file>
+    <file>steam_icon.png</file>
+    <file>steam_landscape.png</file>
+    <file>steam_logo.png</file>
+    <file>steam_portrait.png</file>
+  </qresource>
+  <qresource prefix="/shaders">
+    <file alias="FSR.glsl">shaders/FSR.glsl</file>
+    <file alias="FSRCNNX_x2_8-0-4-1.glsl">shaders/FSRCNNX_x2_8-0-4-1.glsl</file>
+    <file alias="FSRCNNX_x2_16-0-4-1.glsl">shaders/FSRCNNX_x2_16-0-4-1.glsl</file>
+  </qresource>
+</RCC>
